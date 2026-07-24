@@ -53,7 +53,7 @@ export {
 
 const DEFAULT_SOURCE: StickerTextSource = {
   type: "text",
-  text: "PEEL ME\n@cats_juice",
+  text: "PEEL ME\n@AquaLeap",
   color: "#19191d",
   fontFamily: "Arial Rounded MT Bold, Arial Black, sans-serif",
   fontWeight: 900,
@@ -77,7 +77,7 @@ const DEFAULT_SOURCE: StickerTextSource = {
         lineHeight: 0.8,
         runs: [
           {
-            text: "@cats_juice",
+            text: "@AquaLeap",
             color: "#19191d",
             fontSize: 10,
             fontWeight: 500,

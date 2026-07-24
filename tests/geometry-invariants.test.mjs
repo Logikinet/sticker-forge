@@ -640,7 +640,7 @@ test("ships the requested two-line rich-text default", async () => {
     assert.match(source, /text: "PEEL "/);
     assert.match(source, /text: "ME"/);
     assert.match(source, /rgb\(36, 126, 245\)/);
-    assert.match(source, /text: "@cats_juice"/);
+    assert.match(source, /text: "@AquaLeap"/);
     assert.match(source, /fontSize: 10/);
     assert.match(source, /lineHeight: 0\.8/);
     assert.match(source, /fontWeight: 500/);

@@ -131,7 +131,7 @@ type StudioSettings = {
 
 const DEFAULT_INK = "#19191d";
 const DEFAULT_ACCENT = "rgb(36, 126, 245)";
-const DEFAULT_TEXT = "PEEL ME\n@cats_juice";
+const DEFAULT_TEXT = "PEEL ME\n@AquaLeap";
 const DEFAULT_IMAGE_SRC = "/default-image.svg";
 const BACKGROUND_REMOVAL_TIP_SEEN_KEY =
   "sticker-forge-background-removal-tip-seen";
@@ -183,7 +183,7 @@ const DEFAULT_RICH_TEXT = {
       lineHeight: 0.8,
       runs: [
         {
-          text: "@cats_juice",
+          text: "@AquaLeap",
           color: DEFAULT_INK,
           fontSize: 10,
           fontWeight: 500,
@@ -2188,7 +2188,7 @@ export function StickerForgeStudio() {
     controllerRef.current?.setOptions(DEFAULT_SETTINGS);
     if (richEditorRef.current) {
       richEditorRef.current.innerHTML =
-        '<div data-line-height="1.2" style="text-align:center;line-height:33.6px"><span style="color:#19191d;font-size:28px;font-weight:900">PEEL </span><span style="color:rgb(36, 126, 245);font-size:28px;font-weight:900">ME</span></div><div data-line-height="0.8" style="text-align:center;line-height:8px"><span style="color:#19191d;font-size:10px;font-weight:500">@cats_juice</span></div>';
+        '<div data-line-height="1.2" style="text-align:center;line-height:33.6px"><span style="color:#19191d;font-size:28px;font-weight:900">PEEL </span><span style="color:rgb(36, 126, 245);font-size:28px;font-weight:900">ME</span></div><div data-line-height="0.8" style="text-align:center;line-height:8px"><span style="color:#19191d;font-size:10px;font-weight:500">@AquaLeap</span></div>';
     }
     void applySource(makeTextSource(DEFAULT_TEXT, DEFAULT_INK, DEFAULT_RICH_TEXT));
   };
@@ -2798,7 +2798,7 @@ export function StickerForgeStudio() {
                             fontWeight: 500,
                           }}
                         >
-                          @cats_juice
+                          @AquaLeap
                         </span>
                       </div>
                     </div>

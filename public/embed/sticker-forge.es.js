@@ -16911,7 +16911,7 @@ function En(e, t = {}) {
 var Ti = {
   type: "text",
   text: `PEEL ME
-@cats_juice`,
+@AquaLeap`,
   color: "#19191d",
   fontFamily: "Arial Rounded MT Bold, Arial Black, sans-serif",
   fontWeight: 900,
@@ -16933,7 +16933,7 @@ var Ti = {
     align: "center",
     lineHeight: 0.8,
     runs: [{
-      text: "@cats_juice",
+      text: "@AquaLeap",
       color: "#19191d",
       fontSize: 10,
       fontWeight: 500
@@ -16993,7 +16993,7 @@ var uf = class {
       const r = Math.max(2, Math.round(this.container.clientWidth || 640)), A = Math.max(2, Math.round(this.container.clientHeight || 420)), s = this.options.quality === "low" ? 1.25 : 2;
       this.renderer.setPixelRatio(Math.min(Math.min(window.devicePixelRatio || 1, s) * this.renderScale, 6)), this.renderer.setSize(r, A, !1), this.viewportHeightPx = A, this.viewHeight = 2, this.viewWidth = r / A * this.viewHeight, this.groundShadowMesh.scale.set(this.viewWidth * 1.2, this.viewHeight * 1.2, 1), this.camera.left = -this.viewWidth / 2, this.camera.right = this.viewWidth / 2, this.camera.top = this.viewHeight / 2, this.camera.bottom = -this.viewHeight / 2, this.camera.updateProjectionMatrix();
       const a = this.peelShadowLight.shadow.camera, l = Math.max(this.viewWidth, this.viewHeight) * 0.9;
-      a.left = -l, a.right = l, a.top = l, a.bottom = -l, a.near = 0.1, a.far = 16, a.updateProjectionMatrix(), this.artwork && this.updateMeshGeometry(this.artwork.aspect), this.applyOptionsToRenderer(), this.requestRender();
+      a.left = -l, a.right = l, a.top = l, a.bottom = -l, a.near = 0.1, a.far = 16, a.updateProjectionMatrix(), this.artwork && this.updateMeshGeometry(this.artwork.aspect), this.applyOptionsToRenderer(), this.renderer.render(this.scene, this.camera);
     }, this.onPointerDown = (r) => {
       if (this.destroyed || !this.state.ready || this.detachedExitActive || this.entranceActive || r.button !== 0) return;
       const A = this.screenToLocal(r.clientX, r.clientY), s = this.hitEdge(A);
